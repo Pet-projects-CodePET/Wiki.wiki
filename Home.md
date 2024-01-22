@@ -2,19 +2,21 @@ Welcome to the Wiki!
 
 Важные ссылки:
 
-[Наш сайт](https://better-together.acceleratorpracticum.ru/#/)
+[Наш сайт]()
 
-[Miro](https://miro.com/app/board/uXjVNfXpPfY=/?share_link_id=507851784773)
+[Командная таблица](https://docs.google.com/spreadsheets/d/1QXD36DZHGH-bGDUzqYXv3B9DDxJkbzYI0FapSGFM5vk/edit?usp=sharing)
 
-[Фич-листы](https://github.com/volunteers-for-city-projects/Wiki/wiki/Features-list-history)
+[FigJam](https://www.figma.com/file/R0WVoZAc2J6JKywZScWVsV/CodePET?type=whiteboard&node-id=402%3A21&t=k1GijD4iVBBNTtkP-1)
 
-[Требования](https://docs.google.com/document/d/10LMRxSNO8-eP9NIrTids55OoMpdcuBtiKItsZ2MBalI/edit?usp=sharing)
+[Figma Design](https://www.figma.com/file/OkJgqsGOL7OKB2agjVMcST/CodePET?type=design&mode=design&t=k1GijD4iVBBNTtkP-1)
 
-[Mind-map](https://www.mindmeister.com/app/map/2977441503?t=eemdZzivqX)
+[Discord](https://discord.gg/5Ay27uKk)
 
-[Figma Design](https://www.figma.com/file/2cKiLq0Gzh7nGfN7MLhqdI/Untitled?type=design&mode=design&t=JP4RVnvOHH47weVB-1)
+[Требования]()
 
-[Figma User Flow](https://www.figma.com/file/ibGgwHimmuxWJDldJktMVj/UserFlow?type=whiteboard&node-id=0%3A1&t=X1B9BY0vDg5wJgjU-1)
+[Mind-map]()
 
-[Папка QA](https://drive.google.com/drive/folders/1pHN6zslnosi1Oglaw8NjEinKOXrCIc3b?usp=sharing)
+[Папка QA]()
+
+[Qase.io] (https://app.qase.io/login?redirectPath=%2Frun%2FVOLUNTEERS%2Fdashboard%2F78)
 
