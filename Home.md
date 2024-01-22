@@ -2,7 +2,7 @@ Welcome to the Wiki!
 
 Важные ссылки:
 
-[Наш сайт]()
+[Наш сайт](нет)
 
 [Командная таблица](https://docs.google.com/spreadsheets/d/1QXD36DZHGH-bGDUzqYXv3B9DDxJkbzYI0FapSGFM5vk/edit?usp=sharing)
 
@@ -12,11 +12,11 @@ Welcome to the Wiki!
 
 [Discord](https://discord.gg/5Ay27uKk)
 
-[Требования]()
+[Требования](нет)
 
-[Mind-map]()
+[Mind-map](нет)
 
-[Папка QA]()
+[Папка QA](нет)
 
-[Qase.io] (https://app.qase.io/login?redirectPath=%2Frun%2FVOLUNTEERS%2Fdashboard%2F78)
+[Qase.io](https://app.qase.io/login?redirectPath=%2Frun%2FVOLUNTEERS%2Fdashboard%2F78)
 
