@@ -12,7 +12,7 @@ Welcome to the Wiki!
 
 [Discord](https://discord.gg/5Ay27uKk)
 
-[Требования](нет)
+[Требования](https://docs.google.com/document/d/1BJeF_fFi5o3zITS83mEWs93HuW7V__C9sm5aEcvypAs/edit?usp=sharing)
 
 [Mind-map](нет)
 
