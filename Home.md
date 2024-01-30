@@ -14,9 +14,9 @@ Welcome to the Wiki!
 
 [Требования](https://docs.google.com/document/d/1BJeF_fFi5o3zITS83mEWs93HuW7V__C9sm5aEcvypAs/edit?usp=sharing)
 
-[Mind-map](нет)
+[Mind-map](https://miro.com/welcomeonboard/OEZjd1Zsdm93dFVVY3NwcHlDVjhDa1RhMHZOUEtvdldsaERWSDhidFp0eWxGYzR1RmZJZkFYbkFFN1E2T3BRN3wzNDU4NzY0NTY1NTgyMjkxODE1fDI=?share_link_id=510494713060)
 
-[Папка QA](нет)
+[Пример оформления БР](https://docs.google.com/spreadsheets/d/1uK_oPrc92y4umXxartrxMFWjJx2DkCMeW2YOtB6d0sc/edit?usp=sharing)
 
 [Qase.io](https://app.qase.io/login?redirectPath=%2Frun%2FVOLUNTEERS%2Fdashboard%2F78)
 
