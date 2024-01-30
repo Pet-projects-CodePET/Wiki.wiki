@@ -4,7 +4,7 @@ Welcome to the Wiki!
 
 [Наш сайт](нет)
 
-[Командная таблица](https://docs.google.com/spreadsheets/d/1QXD36DZHGH-bGDUzqYXv3B9DDxJkbzYI0FapSGFM5vk/edit?usp=sharing)
+[Командный Excel](https://docs.google.com/spreadsheets/d/1QXD36DZHGH-bGDUzqYXv3B9DDxJkbzYI0FapSGFM5vk/edit?usp=sharing)
 
 [FigJam](https://www.figma.com/file/R0WVoZAc2J6JKywZScWVsV/CodePET?type=whiteboard&node-id=402%3A21&t=k1GijD4iVBBNTtkP-1)
 
