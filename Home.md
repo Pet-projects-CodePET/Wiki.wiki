@@ -2,7 +2,7 @@ Welcome to the Wiki!
 
 Важные ссылки:
 
-[Наш сайт](нет)
+[Наш сайт](https://codepet.tw1.ru/)
 
 [Командный Excel](https://docs.google.com/spreadsheets/d/1QXD36DZHGH-bGDUzqYXv3B9DDxJkbzYI0FapSGFM5vk/edit?usp=sharing)
 
@@ -19,4 +19,6 @@ Welcome to the Wiki!
 [Пример оформления БР](https://docs.google.com/spreadsheets/d/1uK_oPrc92y4umXxartrxMFWjJx2DkCMeW2YOtB6d0sc/edit?usp=sharing)
 
 [Qase.io](https://app.qase.io/login?redirectPath=%2Frun%2FVOLUNTEERS%2Fdashboard%2F78)
+
+[QA](https://drive.google.com/drive/folders/1pU_8oPliC8-ifJnjh29SIHDfXRTr3nLY?usp=sharing)
 
