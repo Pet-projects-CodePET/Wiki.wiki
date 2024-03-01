@@ -2,7 +2,7 @@ Welcome to the Wiki!
 
 Важные ссылки:
 
-[Наш сайт](https://codepet.tw1.ru/)
+[Наш сайт](http://testcodepet.tw1.ru/)
 
 [Командный Excel](https://docs.google.com/spreadsheets/d/1QXD36DZHGH-bGDUzqYXv3B9DDxJkbzYI0FapSGFM5vk/edit?usp=sharing)
 
